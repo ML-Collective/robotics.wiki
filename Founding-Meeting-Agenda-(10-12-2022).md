@@ -11,7 +11,7 @@ Landing page walkthrough and instructions on how to open a pull request to inclu
 Discussion of the mission statement for the group and how we wish to phrase this on the website.
 
 # 4. Brainstorm Event Series
-Establishing our first event series based on what members want to cover. We could choose to do a deep dive on topics such as simulators, ROS, applications of deep reinforcement learning to robotics or even host AMA sessions with invited speakers. 
+Establishing our first event series based on what members want to cover. We could choose to do a deep dive on topics such as simulators, ROS, applications of deep reinforcement learning to robotics, etc. or even host AMA sessions with invited speakers. 
 
 # 5. Robotics Channel Moderators
 We also need committed members who wish to act as moderators for our discord channel.
