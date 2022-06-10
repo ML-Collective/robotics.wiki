@@ -8,7 +8,7 @@ Informal chat where members can talk with each other.
 Landing page walkthrough and instructions on how to open a pull request to include yourself as a member on the landing page.
 
 # 3. Interest Group Mission Statement
-Discussion on the mission statement for the group and how we wish to phrase this on the website.
+Discussion of the mission statement for the group and how we wish to phrase this on the website.
 
 # 4. Brainstorm Event Series
 Establishing our first event series based on what members want to cover. We could choose to do a deep dive on topics such as simulators, ROS, applications of deep reinforcement learning to robotics, AMA sessions with invited speakers etc. 
