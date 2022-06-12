@@ -9,7 +9,6 @@ Landing page walkthrough and instructions on how to open a pull request to inclu
 
 - Consider linking to within mlc wiki first and then to GitHub pages site.
 - Keeping robot in title? (Yes)
--
 
 ## 3. Interest Group Mission Statement
 Discussion of the mission statement for the group and how we wish to phrase this on the website.
