@@ -11,6 +11,9 @@ Points raised during meeting:
 - Consider linking to within mlc wiki first and then to GitHub pages site.
 - Keeping robot in title? (Yes)
 
+Resolution:
+- For now we have maintained the robot section on the website
+
 ## 3. Interest Group Mission Statement
 Discussion of the mission statement for the group and how we wish to phrase this on the website.
 
@@ -18,6 +21,9 @@ Points raised during meeting:
 - Continue discussion on discord to evolve mission statement
 - Materials/guidance for beginners? (ROS, real-world experiments, Udacity course + Coursera etc. - write blog post?)
 - Collaborations to reproduce research papers, writing new research etc. (add more details to mission statement) 
+
+Resolution:
+- We have updated the mission statement to include a few words on fostering collaboration between members. 
 
 ## 4. Brainstorm Event Series
 Establishing our first event series based on what members want to cover. We could choose to do a deep dive on topics such as simulators, ROS, applications of deep reinforcement learning to robotics, etc. or even host AMA sessions with invited speakers. 
@@ -30,6 +36,9 @@ Points raised during meeting:
 - Timezone issues, ensure to have timeslots available for different timezones. 
 - AMA with researchers/engineers/students in academia/industry. Start with informal meetings in smaller numbers and build up to larger sessions. 
 - Coding/implementation sessions.
+
+Resolution:
+- Three meeting types proposed on discord: reading group session, implementation session and watch parties. Scheduling is to occur pending vote displaying interest for various meeting types. 
 
 ## 5. Robotics Channel Moderators
 We also need committed members who wish to act as moderators for our discord channel.
